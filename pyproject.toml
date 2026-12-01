@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vinhos-rs"
+version = "0.1.0"
+description = "Vinhos, turismo e desenvolvimento territorial no Rio Grande do Sul"
+requires-python = ">=3.11"
+dependencies = ["duckdb>=1.2,<2", "pandas>=2.2,<4", "pyarrow>=19,<25", "geopandas>=1,<2", "openpyxl>=3.1,<4"]
+
+[project.optional-dependencies]
+research = ["jupyterlab>=4,<5", "statsmodels>=0.14,<1", "matplotlib>=3.9,<4"]
+
+[project.scripts]
+vinhos-rs = "vinhos_rs.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

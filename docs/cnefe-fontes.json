@@ -1,0 +1,18 @@
+{
+  "versao": "v0.4.1",
+  "origem": "CNEFE 2022 / IBGE, padronização IPEA",
+  "arquivos": [
+    {
+      "arquivo": "municipio_cep.parquet",
+      "url": "https://github.com/ipea/padronizacao_cnefe/releases/download/v0.4.1/municipio_cep.parquet",
+      "bytes": 20965550,
+      "sha256": "80da55c880bddf10fc53eeec407119651d63f576252969b708ff08f2528f7e03"
+    },
+    {
+      "arquivo": "municipio_logradouro_cep.parquet",
+      "url": "https://github.com/ipea/padronizacao_cnefe/releases/download/v0.4.1/municipio_logradouro_cep.parquet",
+      "bytes": 89417587,
+      "sha256": "720c050dad4ab9ff447f66f9ad054fa510817daa44ba77fa128184a583e8bcca"
+    }
+  ]
+}

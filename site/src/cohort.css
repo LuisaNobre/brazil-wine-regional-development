@@ -1,0 +1,48 @@
+.cohort-section {
+  padding: 46px 0 34px;
+  border-bottom: 1px solid var(--line);
+}
+.cohort-intro, .cohort-note {
+  max-width: 1050px;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+.cohort-summary {
+  margin: 22px 0 12px;
+  font-size: .875rem;
+  color: var(--ink);
+  line-height: 1.7;
+}
+.cohort-chart {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  padding-top: 8px;
+  border: 1px solid var(--line);
+  background: #fffefa;
+  scrollbar-color: var(--wine) #eeeee6;
+}
+.cohort-chart:focus-visible {outline: 2px solid var(--wine); outline-offset: 3px;}
+.cohort-svg {display: block; width: 100%; min-width: 960px; height: auto;}
+.cohort-grid {stroke: #dfe2d9; stroke-width: 1;}
+.cohort-axis {fill: #5a675e; font: 14px system-ui, sans-serif;}
+.cohort-axis-title {fill: var(--ink); font: 14px system-ui, sans-serif;}
+.cohort-bar {fill: var(--wine);}
+.cohort-year:hover .cohort-bar, .cohort-year:focus-within .cohort-bar {fill: var(--green);}
+.cohort-hit:focus {outline: none; stroke: var(--green); stroke-width: 1.5; stroke-dasharray: 3 3;}
+.cohort-highlight {min-height: 1.7em; color: var(--wine); font-size: .875rem; line-height: 1.7; margin: 12px 0;}
+.cohort-scroll-note {display: none; font-size: .875rem; color: var(--muted); margin: 8px 0;}
+.cohort-note {margin-bottom: 20px;}
+.cohort-table summary {cursor: pointer; color: var(--wine); font-size: .875rem;}
+.cohort-table-scroll {max-height: 330px; overflow: auto; margin-top: 14px;}
+.cohort-table table {border-collapse: collapse; width: 100%; max-width: 650px; font-size: .875rem;}
+.cohort-table caption {text-align: left; padding: 0 12px 14px 0; line-height: 1.7;}
+.cohort-table th, .cohort-table td {padding: 10px 14px; border-bottom: 1px solid var(--line); text-align: left;}
+.cohort-table thead th {position: sticky; top: 0; background: #eeeee6;}
+.cohort-table tbody th {font-weight: 400;}
+.cohort-table td {font-variant-numeric: tabular-nums;}
+@media (max-width: 1050px) {.cohort-scroll-note {display: block;}}
+@media (max-width: 760px) {
+  .cohort-section {padding-top: 32px;}
+  .cohort-section h2 {font-size: 26px;}
+}

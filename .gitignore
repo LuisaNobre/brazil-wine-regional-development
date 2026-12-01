@@ -1,0 +1,10 @@
+# Dados locais e resultados intermedi?rios
+dados/
+artifacts/
+.venv/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.env
+node_modules/
+site/dist/

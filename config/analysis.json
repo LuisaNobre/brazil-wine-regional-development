@@ -1,0 +1,27 @@
+{
+  "territory": {
+    "uf": "RS",
+    "join_key": "codigo_ibge",
+    "analysis_unit": "municipio",
+    "storage_crs": "EPSG:4326"
+  },
+  "inputs": {
+    "tourism": "dados/DEE-RS",
+    "employment": "dados/RAIS",
+    "companies": "dados/receita_cnpj",
+    "wineries": "dados/SIPEAGRO"
+  },
+  "outputs": {
+    "intermediate": "artifacts/intermediate",
+    "processed": "artifacts/processed",
+    "public": "site/public/data"
+  },
+  "parameters": {
+    "years": null,
+    "wine_cnae": [],
+    "tourism_cnae": [],
+    "comparison_municipalities": [],
+    "minimum_group_size": null
+  },
+  "status": "Classificações, períodos e regras de divulgação pendentes de validação das bases."
+}

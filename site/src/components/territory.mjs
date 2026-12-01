@@ -1,0 +1,16 @@
+import {el} from './ui.mjs';
+import {inTerritory,territoryQuery,territoryLabel} from '../state/territory.mjs';
+
+export function territoryControl(states,initial,onChange){
+ let selected=[...initial];
+ const box=el('section',null,'territory-control'),top=el('div',null,'territory-top'),title=el('strong','Recorte territorial'),summary=el('span'),chooser=el('details'),caption=el('summary','Escolher estados'),grid=el('div',null,'territory-grid'),actions=el('div',null,'territory-actions');
+ chooser.append(caption,grid);top.append(title,summary,chooser);box.append(top,el('p','Rio Grande do Sul é a seleção inicial. Escolha várias UFs ou o Brasil inteiro; os filtros acompanham a navegação entre páginas.'));
+ const inputs=[];
+ function update(notify=true){for(const {input,uf} of inputs)input.checked=selected.includes(uf);summary.textContent=territoryLabel(selected);for(const a of document.querySelectorAll('.page-nav a, footer a, a.brand')){if(a.getAttribute('href')?.startsWith('#'))continue;const url=new URL(a.href);if(url.origin!==location.origin)continue;url.searchParams.delete('uf');territoryQuery(url.searchParams,selected);a.href=url.pathname+url.search+url.hash;}if(notify)onChange([...selected]);}
+ for(const s of states){const label=el('label'),input=el('input');input.type='checkbox';input.value=s.uf;input.name='uf';input.onchange=()=>{selected=selected.filter(uf=>uf!=='*'&&uf!==s.uf);if(input.checked)selected.push(s.uf);if(!selected.length)selected=['RS'];update();};label.append(input,el('span',`${s.nome} (${s.uf})`));grid.append(label);inputs.push({input,uf:s.uf});}
+ for(const [label,ufs] of [['Brasil inteiro',['*']],['Voltar ao RS',['RS']]]){const button=el('button',label);button.type='button';button.onclick=()=>{selected=ufs;update();};actions.append(button);}chooser.append(actions);document.querySelector('.page-nav').after(box);update(false);
+ return {reset(){selected=['RS'];update();},get:()=>[...selected]};
+}
+export function cityOptions(select,cities,ufs){const previous=select.value;for(const option of [...select.options])if(option.value&&!option.value.startsWith('__'))option.remove();for(const city of cities.filter(c=>inTerritory(c,ufs)).sort((a,b)=>a.nome.localeCompare(b.nome,'pt-BR'))){const option=el('option',`${city.nome} · ${city.uf}`);option.value=city.codigo_ibge;select.append(option);}select.value=previous;if(select.selectedIndex<0)select.value='';}
+export function fitTerritory(map,boundaries,ufs){if(!map)return;const features=boundaries.features.filter(f=>ufs.includes('*')||ufs.some(uf=>String(f.properties.codarea).startsWith(ufPrefixes[uf])));let west=180,south=90,east=-180,north=-90;function visit(c){if(typeof c[0]==='number'){west=Math.min(west,c[0]);east=Math.max(east,c[0]);south=Math.min(south,c[1]);north=Math.max(north,c[1]);}else c.forEach(visit);}features.forEach(f=>visit(f.geometry.coordinates));if(west<=east)map.fitBounds([[west,south],[east,north]],{padding:30,duration:400,maxZoom:9});}
+export const ufPrefixes={RO:'11',AC:'12',AM:'13',RR:'14',PA:'15',AP:'16',TO:'17',MA:'21',PI:'22',CE:'23',RN:'24',PB:'25',PE:'26',AL:'27',SE:'28',BA:'29',MG:'31',ES:'32',RJ:'33',SP:'35',PR:'41',SC:'42',RS:'43',MS:'50',MT:'51',GO:'52',DF:'53'};

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#722b49">
+  <title>Vitivinicultura e Desenvolvimento Econômico Regional no Brasil</title>
+  <meta name="description" content="Concentração territorial, tradição empresarial e renovação dos polos vinícolas brasileiros: uma análise econômica baseada em dados públicos.">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./src/styles.css">
+  <link rel="stylesheet" href="./src/multipage.css">
+  <link rel="stylesheet" href="./src/economic-report.css">
+  <link rel="stylesheet" href="./src/employment.css">
+  <link rel="stylesheet" href="./src/employment-profiles.css">
+  <link rel="stylesheet" href="./vendor/maplibre-gl.css">
+  <script src="./vendor/maplibre-gl.js" defer></script>
+  <script type="module" src="./src/economic-report.js"></script>
+  <script type="module" src="./src/economic-dynamics.js"></script>
+  <script type="module" src="./src/employment.js"></script>
+  <script type="module" src="./src/employment-profiles.js"></script>
+</head>
+<body data-page="relatorio">
+  <a class="skip-link" href="#relatorio">Ir para a análise</a>
+  <header class="masthead"><a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">V.</span><span>VINHOS <em>&</em> TERRITÓRIOS</span></a><span class="edition">PESQUISA ECONÔMICA E TERRITORIAL</span></header>
+  <nav class="page-nav" aria-label="Páginas do observatório"><a href="./index.html" aria-current="page">Análise econômica</a><a href="./receita.html">Receita Federal</a><a href="./sipeagro.html">SIPEAGRO</a><a href="./municipios.html">Municípios e desenvolvimento</a></nav>
+  <main id="relatorio">
+    <header class="report-hero" aria-labelledby="report-title">
+      <p class="eyebrow">ANÁLISE ECONÔMICA · BRASIL</p>
+      <h1 id="report-title">Vitivinicultura e Desenvolvimento Econômico Regional no Brasil</h1>
+      <p class="report-subtitle">Uma análise econômica e territorial baseada em dados públicos do MAPA, da Receita Federal e do IBGE.</p>
+      <p class="report-scope">Para simplificar a comparação, esta etapa da pesquisa se concentra nos <strong>14 principais polos vinícolas selecionados a partir do Anuário do Vinho 2026, do MAPA, com dados referentes a 2025</strong>. Sua concentração de estabelecimentos torna esses municípios especialmente relevantes para a análise, embora não representem toda a diversidade da vitivinicultura brasileira.</p>
+      <p class="analysis-note" id="report-source-periods"><strong>Referências dos cadastros.</strong> A seleção dos polos usa o Anuário de 2026 (ano de referência: 2025). Já os dados detalhados de estabelecimentos do MAPA/SIPEAGRO e da Receita Federal utilizados nesta pesquisa têm referência em <strong>2023</strong>, as bases mais recentes disponíveis para este estudo. Essas referências são distintas das datas de concessão do registro e de início cadastral de cada estabelecimento.</p>
+      <div class="report-meta"><span>Referência: <strong>2025</strong></span><span>Análise exploratória e descritiva</span></div>
+    </header>
+    <nav class="report-contents" aria-label="Seções da análise"><a href="#concentracao">Concentração territorial</a><a href="#maturidade">Tradição e renovação</a><a href="#dinamismo">Dinamismo econômico</a><a href="#emprego">Turismo e emprego</a></nav>
+    <section id="concentracao" class="report-section" aria-labelledby="concentration-title">
+      <h2 id="concentration-title">A concentração territorial da vitivinicultura brasileira</h2>
+      <p class="prose">A produção de vinho está associada a territórios com trajetórias próprias. A distribuição das vinícolas registradas revela a dimensão dessa concentração e permite identificar os principais polos para estudar suas características empresariais e seu desenvolvimento.</p>
+      <div class="report-metrics" aria-label="Indicadores do Anuário do Vinho 2026"><div><strong>965</strong><span>vinícolas registradas no Brasil</span></div><div><strong>327</strong><span>municípios com vinícolas registradas</span></div><div><strong>14</strong><span>municípios com dez ou mais vinícolas</span></div><div><strong>600</strong><span>vinícolas no Rio Grande do Sul</span></div></div>
+      <p class="key-finding">Os 14 maiores polos reúnem <strong>{{selected}} vinícolas, ou {{share}}% do total nacional</strong>. O Rio Grande do Sul concentra {{rs_share}}% dos registros brasileiros.</p>
+      <p class="prose">Flores da Cunha, Bento Gonçalves e Caxias do Sul lideram esse conjunto. A presença de municípios de Santa Catarina, São Paulo e Espírito Santo também evidencia polos fora do Rio Grande do Sul.</p>
+      <figure class="polos-map-figure" aria-labelledby="polos-map-title">
+        <figcaption><h3 id="polos-map-title">Onde estão os municípios selecionados</h3><p>Localize os polos e amplie a Serra Gaúcha para distinguir os municípios mais próximos.</p></figcaption>
+        <div class="polos-map-controls"><label for="polos-city">Localizar município<select id="polos-city"><option value="">Todos os 14 municípios</option></select></label><div class="polos-map-actions"><button id="polos-fit" type="button">Todos os polos</button><button id="polos-serra" type="button">Serra Gaúcha</button><button id="polos-brasil" type="button">Brasil</button></div></div>
+        <div id="polos-map" class="polos-map" role="region" aria-label="Mapa interativo dos 14 municípios selecionados para a análise"></div>
+        <p id="polos-map-status" class="figure-source" role="status" aria-live="polite">Os 14 municípios estão relacionados na tabela abaixo. O mapa carrega ao entrar nesta seção.</p>
+        <p class="figure-source">Fonte territorial: IBGE. Pontos indicam posições aproximadas dos municípios, não endereços de vinícolas. Selecione um município no mapa ou na lista para consultar seu nome e o número de registros no Anuário.</p>
+        <noscript><p class="figure-source">Ative o JavaScript para explorar o mapa. Os nomes e valores permanecem disponíveis na tabela abaixo.</p></noscript>
+      </figure>
+      <div class="concentration-layout"><figure class="report-figure"><figcaption><h3>Vinícolas registradas por município</h3><p>Municípios com dez ou mais registros · referência 2025</p></figcaption><div class="chart-scroll" tabindex="0" role="region" aria-label="Gráfico de concentração territorial; role horizontalmente em telas pequenas">{{concentration_chart}}</div><p class="figure-source">Fonte: MAPA, Anuário do Vinho 2026, referência 2025, Tabela 1, p. 20.</p></figure>
+      <div class="report-table-scroll" tabindex="0" role="region" aria-label="Tabela de concentração territorial"><table class="report-table concentration-table"><caption>Os 14 municípios de referência</caption><thead><tr><th scope="col">Município</th><th scope="col">UF</th><th scope="col">Vinícolas registradas</th><th scope="col">Participação nacional</th></tr></thead><tbody>{{concentration_rows}}</tbody><tfoot><tr><th scope="row" colspan="2">Total selecionado</th><td class="numeric">{{selected}}</td><td class="numeric">{{share}}%</td></tr></tfoot></table></div></div>
+    </section>
+    <section id="maturidade" class="report-section" aria-labelledby="maturity-title">
+      <h2 id="maturity-title">Tradição e renovação dos polos vinícolas</h2>
+      <p class="prose">O número de vinícolas não revela, por si só, a trajetória de um polo. A idade dos estabelecimentos ajuda a reconhecer a permanência empresarial; o tempo desde a concessão do registro no MAPA mostra outro aspecto dessa trajetória, ligado à formalização da atividade.</p>
+      <div class="date-definitions"><article><h3>Idade cadastral · Receita Federal</h3><p>Tempo desde a abertura do estabelecimento no CNPJ.</p></article><article><h3>Tempo de registro · MAPA</h3><p>Tempo desde a primeira concessão específica de produção de vinho.</p></article></div>
+      <p class="analysis-note">Referência das idades: 2025. São analisados {{analyzed}} produtores com concessão até esse ano, dos quais {{valid_cnpj}} têm data CNPJ válida. As extrações de novembro de 2026 e os critérios diferem dos utilizados no Anuário; as contagens não são diretamente equivalentes nem reconstituem integralmente o universo existente em 2025.</p>
+      <div class="table-heading"><h3>A trajetória dos estabelecimentos em cada polo</h3><a href="./public/data/analise-economica/polos-vinicolas.csv" download>Baixar dados da tabela</a></div>
+      <p class="table-help">Idades em anos; percentuais sobre os registros MAPA analisados. Role a tabela para consultar todas as colunas.</p>
+      <div class="report-table-scroll age-table-scroll" tabindex="0" role="region" aria-label="Tabela completa de maturidade; role horizontalmente para todas as variáveis"><table class="report-table age-table"><caption>Idade cadastral e tempo desde a concessão · referência 2025</caption><thead><tr><th scope="col">Município</th><th scope="col">UF</th><th scope="col">Vinícolas no Anuário</th><th scope="col">Vinícolas analisadas</th><th scope="col">Datas CNPJ válidas</th><th scope="col">Primeira abertura CNPJ</th><th scope="col">Primeira concessão MAPA</th><th scope="col">Idade média CNPJ</th><th scope="col">Idade mediana CNPJ</th><th scope="col">Idade média MAPA</th><th scope="col">Idade mediana MAPA</th><th scope="col">MAPA: mais de 20 anos</th><th scope="col">MAPA: menos de 10 anos</th></tr></thead><tbody>{{age_rows}}</tbody></table></div>
+      <p id="nota-santa-teresa" class="sample-note"><strong>* Santa Teresa: apenas uma data CNPJ válida.</strong> A média e a mediana CNPJ representam somente esse estabelecimento. As estatísticas de idade utilizam apenas datas válidas.</p>
+      <figure class="report-figure age-figure"><figcaption><h3>Idade média segundo a Receita Federal e o MAPA</h3><p>Duas referências da trajetória dos estabelecimentos · anos em 2025</p></figcaption><div class="chart-legend"><span><i class="legend-cnpj"></i>Receita Federal · CNPJ</span><span><i class="legend-mapa"></i>SIPEAGRO · MAPA</span></div><div class="chart-scroll" tabindex="0" role="region" aria-label="Gráfico comparativo de idade média; role horizontalmente em telas pequenas">{{age_chart}}</div><p class="figure-source">Fontes: Receita Federal e SIPEAGRO/MAPA, novembro de 2026. <strong>* Santa Teresa: uma única observação CNPJ válida.</strong></p></figure>
+      <div class="prose article-reading">{{examples}}</div>
+      <figure class="report-figure"><figcaption><h3>Concessões recentes em polos tradicionais</h3><p>Produtores com menos de dez anos desde a concessão MAPA · % em 2025</p></figcaption><div class="chart-scroll" tabindex="0" role="region" aria-label="Gráfico de percentual de concessões recentes; role horizontalmente em telas pequenas">{{recent_chart}}</div><p class="figure-source">Fonte: SIPEAGRO/MAPA, novembro de 2026. Concessão recente não comprova a abertura de uma nova vinícola, assim como a abertura do CNPJ não comprova o início da produção de vinho.</p></figure>
+      <div class="article-data"><a href="./public/data/analise-economica/polos-vinicolas.csv" download>Baixar dados</a><a href="./public/data/analise-economica/polos-vinicolas.json" download>Consultar dados e referências</a></div>
+    </section>
+{{economic_dynamics}}
+{{wine_employment}}
+  </main>
+  <footer><span>VINHOS <em>&</em> TERRITÓRIOS · BRASIL</span><p>Pesquisa econômica e territorial · análise exploratória e descritiva</p><a href="#report-title">Voltar ao início</a></footer>
+</body>
+</html>

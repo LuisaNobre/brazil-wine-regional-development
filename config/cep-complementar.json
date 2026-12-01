@@ -1,0 +1,158 @@
+{
+  "descricao": "Respostas de CEP usadas como complemento ao CNEFE, sem novas consultas autom?ticas. Coordenadas aproximadas, validadas na malha municipal.",
+  "ceps": {
+    "94360000": {
+      "consultado_em_utc": "2026-11-10T23:32:55.034899+00:00",
+      "url": "https://cep.awesomeapi.com.br/json/94360000",
+      "payload": {
+        "cep": "94360000",
+        "address_type": "",
+        "address_name": "",
+        "address": "",
+        "state": "RS",
+        "district": "",
+        "lat": "-29.942289",
+        "lng": "-50.9907877",
+        "city": "Gravataí",
+        "city_ibge": "4309209",
+        "ddd": "51"
+      }
+    },
+    "94760970": {
+      "consultado_em_utc": "2026-11-10T23:33:00.356083+00:00",
+      "url": "https://cep.awesomeapi.com.br/json/94760970",
+      "payload": {
+        "cep": "94760970",
+        "address_type": "Rodovia",
+        "address_name": "RS 040 Km 26, s/n",
+        "address": "Rodovia RS 040 Km 26, s/n",
+        "state": "RS",
+        "district": "Centro",
+        "lat": "-30.080793",
+        "lng": "-51.0997112",
+        "city": "Viamão",
+        "city_ibge": "4323002",
+        "ddd": "51"
+      }
+    },
+    "95010970": {
+      "consultado_em_utc": "2026-11-10T23:33:08.741574+00:00",
+      "url": "https://cep.awesomeapi.com.br/json/95010970",
+      "payload": {
+        "cep": "95010970",
+        "address_type": "Avenida",
+        "address_name": "Rio Branco, 194",
+        "address": "Avenida Rio Branco, 194",
+        "state": "RS",
+        "district": "São Pelegrino",
+        "lat": "-29.1700175",
+        "lng": "-51.1896084",
+        "city": "Caxias do Sul",
+        "city_ibge": "4305108",
+        "ddd": "54"
+      }
+    },
+    "95020972": {
+      "consultado_em_utc": "2026-11-10T23:33:13.234021+00:00",
+      "url": "https://cep.awesomeapi.com.br/json/95020972",
+      "payload": {
+        "cep": "95020972",
+        "address_type": "Rua",
+        "address_name": "Sinimbu, 1951",
+        "address": "Rua Sinimbu, 1951",
+        "state": "RS",
+        "district": "Centro",
+        "lat": "-29.168624",
+        "lng": "-51.1811924",
+        "city": "Caxias do Sul",
+        "city_ibge": "4305108",
+        "ddd": "54"
+      }
+    },
+    "95041970": {
+      "consultado_em_utc": "2026-11-10T23:33:22.424094+00:00",
+      "url": "https://cep.awesomeapi.com.br/json/95041970",
+      "payload": {
+        "cep": "95041970",
+        "address_type": "Rua",
+        "address_name": "Alaor Irani Rocha, 30",
+        "address": "Rua Alaor Irani Rocha, 30",
+        "state": "RS",
+        "district": "São José",
+        "lat": "-29.146837",
+        "lng": "-51.1843648",
+        "city": "Caxias do Sul",
+        "city_ibge": "4305108",
+        "ddd": "54"
+      }
+    },
+    "95076990": {
+      "consultado_em_utc": "2026-11-10T23:33:40.867627+00:00",
+      "url": "https://cep.awesomeapi.com.br/json/95076990",
+      "payload": {
+        "cep": "95076990",
+        "address_type": "São",
+        "address_name": "Virgílio da 6ª Légua",
+        "address": "São Virgílio da 6ª Légua",
+        "state": "RS",
+        "district": "",
+        "lat": "-29.200715",
+        "lng": "-51.132891",
+        "city": "Caxias do Sul",
+        "city_ibge": "4305108",
+        "ddd": "54"
+      }
+    },
+    "95097970": {
+      "consultado_em_utc": "2026-11-10T23:33:53.311881+00:00",
+      "url": "https://cep.awesomeapi.com.br/json/95097970",
+      "payload": {
+        "cep": "95097970",
+        "address_type": "Rua",
+        "address_name": "General Sampaio, 247",
+        "address": "Rua General Sampaio, 247",
+        "state": "RS",
+        "district": "Rio Branco",
+        "lat": "-29.1779706",
+        "lng": "-51.1945947",
+        "city": "Caxias do Sul",
+        "city_ibge": "4305108",
+        "ddd": "54"
+      }
+    },
+    "95115990": {
+      "consultado_em_utc": "2026-11-10T23:34:02.498472+00:00",
+      "url": "https://cep.awesomeapi.com.br/json/95115990",
+      "payload": {
+        "cep": "95115990",
+        "address_type": "Loreto-2",
+        "address_name": "Légua",
+        "address": "Loreto-2 Légua",
+        "state": "RS",
+        "district": "",
+        "lat": "-29.1634031",
+        "lng": "-51.1796683",
+        "city": "Caxias do Sul",
+        "city_ibge": "4305108",
+        "ddd": "54"
+      }
+    },
+    "95124971": {
+      "consultado_em_utc": "2026-11-10T23:34:07.680933+00:00",
+      "url": "https://cep.awesomeapi.com.br/json/95124971",
+      "payload": {
+        "cep": "95124971",
+        "address_type": "Rodovia",
+        "address_name": "BR-116, Km 171",
+        "address": "Rodovia BR-116, Km 171",
+        "state": "RS",
+        "district": "Vila Cristina",
+        "lat": "-29.3102109",
+        "lng": "-51.1677369",
+        "city": "Caxias do Sul",
+        "city_ibge": "4305108",
+        "ddd": "54"
+      }
+    }
+  }
+}

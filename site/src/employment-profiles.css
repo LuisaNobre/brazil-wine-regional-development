@@ -1,0 +1,30 @@
+#emprego .employment-profiles{border-top:1px solid var(--line);margin-top:38px;padding-top:16px}
+#emprego .profiles-controls{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:18px;background:#f7f4f6;border:1px solid var(--line);padding:18px;margin:26px 0 12px}
+#emprego .profiles-controls label{display:grid;gap:8px;min-width:0;font-size:.95rem}
+#emprego .profiles-controls select{width:100%;padding:10px;font:inherit;border:1px solid var(--line);background:#fff;color:inherit}
+#emprego .profiles-age-control{border:1px solid var(--line);background:#f7f4f6;padding:18px;margin:20px 0}
+#emprego .profiles-age-control label{display:grid;gap:8px;max-width:360px;font-size:.95rem}
+#emprego .profiles-age-control select{width:100%;padding:10px;font:inherit;border:1px solid var(--line);background:#fff;color:inherit}
+#emprego .profiles-age-control p{margin:12px 0 0}
+#emprego .employment-profiles h4{font:1.5rem/1.4 var(--serif);margin:30px 0 18px}
+#emprego .profiles-limitation{padding:16px 20px;border-left:3px solid var(--wine);background:#f7f3f6;font-size:.95rem;line-height:1.85}
+#emprego .profiles-figure{border:1px solid var(--line);margin:26px 0;padding:24px}
+#emprego .profiles-figure h5{font-size:1rem;line-height:1.6;margin:0 0 8px}
+#emprego .profiles-figure figcaption p{font-size:.875rem;color:var(--muted);margin-bottom:16px}
+#emprego .profiles-legend{display:flex;flex-wrap:wrap;gap:12px 24px;font-size:.8rem;margin-bottom:22px}
+#emprego .profiles-legend>span{display:flex;gap:8px;align-items:center}
+#emprego .profiles-legend i{width:16px;height:12px;display:block;flex-shrink:0}
+#emprego .profiles-stack-row{margin:20px 0}
+#emprego .profiles-overview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+#emprego .profiles-overview .profiles-stack-row{border-top:1px solid var(--line);padding-top:14px;margin:8px 0}
+#emprego .profiles-stack-row>strong{display:block;font-size:.875rem;font-weight:600;margin-bottom:8px}
+#emprego .profiles-stack{display:flex;height:38px;background:#f0ebee;overflow:hidden}
+#emprego .profiles-stack>span{display:flex;align-items:center;justify-content:center;color:#fff;font-size:.8rem;text-shadow:0 1px 2px #30212e;white-space:nowrap;font-variant-numeric:tabular-nums}
+#emprego .profiles-empty{font-size:.875rem;color:var(--muted)}
+#emprego .profiles-table-scroll{overflow:auto;border:1px solid var(--line);margin:24px 0}
+#emprego .profiles-table-scroll table{min-width:760px}
+#emprego .profiles-wage-table{min-width:1230px!important}
+#emprego .profiles-small-sample{background:#f8eef3}
+#emprego .profiles-summary{font-size:.95rem;line-height:1.8;color:var(--wine);margin:18px 0 0}
+@media(max-width:760px){#emprego .profiles-controls{grid-template-columns:1fr;padding:14px}#emprego .profiles-figure{padding:18px 12px}#emprego .profiles-stack>span{font-size:.7rem}#emprego .profiles-overview{grid-template-columns:1fr}}
+@media print{#emprego .profiles-controls{display:none}#emprego .profiles-table-scroll table{min-width:0!important;font-size:7pt}#emprego .profiles-figure{break-inside:avoid}}

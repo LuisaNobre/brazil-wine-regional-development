@@ -1,0 +1,46 @@
+#emprego h3{font:1.6rem/1.4 var(--serif);margin:30px 0 16px}
+#emprego .employment-coverage{font-size:.95rem;line-height:1.8;border-left:3px solid var(--wine);background:#f7f3f6;padding:16px 20px;margin:24px 0}
+#emprego .employment-heat-scroll,#emprego .employment-table-scroll{overflow:auto;border:1px solid var(--line);margin:24px 0 12px}
+#emprego .employment-heat{border-collapse:separate;border-spacing:0;width:100%;min-width:900px;font-size:.875rem;font-variant-numeric:tabular-nums}
+#emprego .employment-heat caption{text-align:left;padding:15px;background:#f6f4f6;font-weight:600}
+#emprego .employment-heat th,#emprego .employment-heat td{padding:13px;border:2px solid #fff;line-height:1.5}
+#emprego .employment-heat th{background:#f5f3f5;text-align:left;font-weight:600}
+#emprego .employment-heat tbody th{position:sticky;left:0;min-width:200px;background:#f5f3f5;z-index:1}
+#emprego .employment-heat th span{font-weight:400;color:var(--muted)}
+#emprego .employment-heat td{text-align:center;min-width:110px;font-size:1rem}
+#emprego .ql-low{background:#eeecef;color:#514951}
+#emprego .ql-one{background:#f0dbe5;color:#5c253d;font-weight:650}
+#emprego .ql-two{background:#d9aec2;color:#4b1930;font-weight:650}
+#emprego .ql-three{background:#9f5577;color:#fff;font-weight:650}
+#emprego .ql-high{background:#722b49;color:#fff;font-weight:650}
+#emprego .ql-missing{background:repeating-linear-gradient(135deg,#f7f6f7,#f7f6f7 5px,#edebee 5px,#edebee 6px);color:var(--muted)}
+#emprego .employment-heat-key{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:.8rem;color:var(--muted);line-height:1.7;margin-bottom:28px}
+#emprego .employment-controls{display:flex;flex-wrap:wrap;align-items:end;gap:20px 32px;margin:32px 0;padding:18px 20px;background:#f7f4f6;border:1px solid var(--line)}
+#emprego .employment-controls label{display:grid;gap:8px;font-size:.95rem;flex:1;max-width:480px;min-width:220px}
+#emprego select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14'%3E%3Cpath d='m3 5 4 4 4-4' fill='none' stroke='%23722b49' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 12px center;border:1px solid var(--line);border-radius:3px;padding:11px 34px 11px 12px;font-size:1rem;color:var(--ink);width:100%;min-width:0}
+#emprego .employment-controls p{font-size:.875rem;color:var(--muted);margin:0;flex:1;min-width:180px}
+#emprego .employment-figure{border:1px solid var(--line);padding:24px;margin:26px 0}
+#emprego h4{font-size:1rem;line-height:1.6;margin:0 0 8px}
+#emprego figcaption p{font-size:.875rem;color:var(--muted);margin-bottom:16px}
+#emprego .employment-legend{display:flex;flex-wrap:wrap;gap:12px 24px;font-size:.875rem;margin-bottom:20px}
+#emprego .employment-legend span{display:flex;gap:8px;align-items:center}
+#emprego .employment-legend i{width:20px;height:8px;display:inline-block}
+#emprego .employment-city-color{background:#722b49}#emprego .employment-state-color{background:#817681}
+#emprego .employment-bar-row{display:grid;grid-template-columns:190px minmax(0,1fr);gap:16px;padding:13px 0;border-top:1px solid var(--line);align-items:center}
+#emprego .employment-bar-row>strong{font-size:.875rem;line-height:1.6;font-weight:500}
+#emprego .employment-bar-pair{display:grid;gap:8px;min-width:0}
+#emprego .employment-bar-line{display:grid;grid-template-columns:70px minmax(0,1fr) 170px;gap:12px;align-items:center;font-size:.875rem;line-height:1.6;min-width:0}
+#emprego .employment-bar-label{font-size:.8rem;color:var(--muted)}
+#emprego .employment-bar-track{height:10px;background:#f1edf0;display:block}
+#emprego .employment-bar-track i{height:100%;display:block;background:#722b49}
+#emprego .state .employment-bar-track i{background:#817681}
+#emprego .employment-bar-value{text-align:right;font-variant-numeric:tabular-nums}
+#emprego .employment-table{min-width:1820px}
+#emprego .employment-table th:first-child{position:sticky;left:0;background:#fff;border-right:1px solid var(--line);min-width:190px;z-index:1}
+#emprego .employment-table thead th{background:#f3f0f3}
+#emprego .employment-table th button{padding:0;background:none;border:0;color:var(--wine);font-size:inherit;font-weight:600;text-align:left;text-decoration:underline;text-underline-offset:3px}
+#emprego .employment-table th[aria-sort=ascending] button::after{content:' ↑'}#emprego .employment-table th[aria-sort=descending] button::after{content:' ↓'}
+#emprego .employment-reset{font-size:.875rem;background:#fff;border:1px solid var(--line);padding:10px 14px;color:var(--wine);border-radius:3px}
+#emprego .employment-data-link{font-size:.875rem;color:var(--wine)}
+@media(max-width:760px){#emprego .employment-figure{padding:18px 12px}#emprego .employment-bar-row{grid-template-columns:1fr;gap:8px}#emprego .employment-bar-line{grid-template-columns:64px minmax(0,1fr) 145px;gap:8px;font-size:.8rem}#emprego .employment-controls{padding:14px}#emprego .employment-controls label{min-width:0;max-width:none;flex-basis:100%}}
+@media print{#emprego .employment-controls,#emprego .employment-reset{display:none}#emprego .employment-table,#emprego .employment-heat{min-width:0;font-size:7pt}#emprego .employment-table th:first-child,#emprego .employment-heat tbody th{position:static;min-width:0}#emprego .employment-heat td{min-width:0;font-size:8pt}}

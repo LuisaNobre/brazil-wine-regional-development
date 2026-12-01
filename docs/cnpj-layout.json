@@ -1,0 +1,127 @@
+{
+  "fonte": "https://www.gov.br/receitafederal/dados/cnpj-metadados.pdf",
+  "delimitador": ";",
+  "cabecalho": false,
+  "colunas": [
+    {
+      "posicao": 1,
+      "nome": "cnpj_basico"
+    },
+    {
+      "posicao": 2,
+      "nome": "cnpj_ordem"
+    },
+    {
+      "posicao": 3,
+      "nome": "cnpj_dv"
+    },
+    {
+      "posicao": 4,
+      "nome": "matriz_filial"
+    },
+    {
+      "posicao": 5,
+      "nome": "nome_fantasia"
+    },
+    {
+      "posicao": 6,
+      "nome": "situacao_cadastral"
+    },
+    {
+      "posicao": 7,
+      "nome": "data_situacao"
+    },
+    {
+      "posicao": 8,
+      "nome": "motivo_situacao"
+    },
+    {
+      "posicao": 9,
+      "nome": "cidade_exterior"
+    },
+    {
+      "posicao": 10,
+      "nome": "pais"
+    },
+    {
+      "posicao": 11,
+      "nome": "inicio_atividade"
+    },
+    {
+      "posicao": 12,
+      "nome": "cnae_principal"
+    },
+    {
+      "posicao": 13,
+      "nome": "cnaes_secundarios"
+    },
+    {
+      "posicao": 14,
+      "nome": "tipo_logradouro"
+    },
+    {
+      "posicao": 15,
+      "nome": "logradouro"
+    },
+    {
+      "posicao": 16,
+      "nome": "numero"
+    },
+    {
+      "posicao": 17,
+      "nome": "complemento"
+    },
+    {
+      "posicao": 18,
+      "nome": "bairro"
+    },
+    {
+      "posicao": 19,
+      "nome": "cep"
+    },
+    {
+      "posicao": 20,
+      "nome": "uf"
+    },
+    {
+      "posicao": 21,
+      "nome": "municipio_receita"
+    },
+    {
+      "posicao": 22,
+      "nome": "ddd_1"
+    },
+    {
+      "posicao": 23,
+      "nome": "telefone_1"
+    },
+    {
+      "posicao": 24,
+      "nome": "ddd_2"
+    },
+    {
+      "posicao": 25,
+      "nome": "telefone_2"
+    },
+    {
+      "posicao": 26,
+      "nome": "ddd_fax"
+    },
+    {
+      "posicao": 27,
+      "nome": "fax"
+    },
+    {
+      "posicao": 28,
+      "nome": "email"
+    },
+    {
+      "posicao": 29,
+      "nome": "situacao_especial"
+    },
+    {
+      "posicao": 30,
+      "nome": "data_situacao_especial"
+    }
+  ]
+}

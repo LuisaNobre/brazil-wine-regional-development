@@ -1,0 +1,553 @@
+{
+  "fonte": "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome — IVCAD",
+  "competencia": "202610",
+  "origem": "https://paineis.mds.gov.br",
+  "referencia_confirmada_por": "usuaria",
+  "referencia_estadual_validada": false,
+  "serie_historica_disponivel": false,
+  "dimensoes": {
+    "NC": "Necessidade de cuidados",
+    "DPI": "Desenvolvimento na primeira infância",
+    "DCA": "Desenvolvimento de crianças e adolescentes",
+    "TQA": "Trabalho e qualificação de adultos",
+    "DR": "Disponibilidade de recursos",
+    "CH": "Condições habitacionais"
+  },
+  "municipios": [
+    {
+      "codigo_ibge": "4308201",
+      "municipio": "Flores da Cunha",
+      "uf": "RS",
+      "indices": {
+        "IVCAD": 0.2555140495867769,
+        "NC": 0.4712628099173551,
+        "DPI": 0.1200578512396694,
+        "DCA": 0.02776859504132231,
+        "TQA": 0.595882644628099,
+        "DR": 0.2173553719008264,
+        "CH": 0.1007900826446281
+      }
+    },
+    {
+      "codigo_ibge": "4302105",
+      "municipio": "Bento Gonçalves",
+      "uf": "RS",
+      "indices": {
+        "IVCAD": 0.2557531899380242,
+        "NC": 0.4623219103171708,
+        "DPI": 0.0918323004010207,
+        "DCA": 0.05585125774699229,
+        "TQA": 0.5810266131972303,
+        "DR": 0.2250273423259205,
+        "CH": 0.1184352898286549
+      }
+    },
+    {
+      "codigo_ibge": "4305108",
+      "municipio": "Caxias do Sul",
+      "uf": "RS",
+      "indices": {
+        "IVCAD": 0.2671713203397087,
+        "NC": 0.4571221360053774,
+        "DPI": 0.08749520376367101,
+        "DCA": 0.04926987230402662,
+        "TQA": 0.5814625160383659,
+        "DR": 0.2917608602676117,
+        "CH": 0.1358454817620813
+      }
+    },
+    {
+      "codigo_ibge": "4308607",
+      "municipio": "Garibaldi",
+      "uf": "RS",
+      "indices": {
+        "IVCAD": 0.2808568665377176,
+        "NC": 0.4569864603481624,
+        "DPI": 0.08441586073500969,
+        "DCA": 0.07466150870406191,
+        "TQA": 0.6033713733075434,
+        "DR": 0.2935203094777563,
+        "CH": 0.1722553191489362
+      }
+    },
+    {
+      "codigo_ibge": "4307906",
+      "municipio": "Farroupilha",
+      "uf": "RS",
+      "indices": {
+        "IVCAD": 0.2851566613162121,
+        "NC": 0.4375691813804169,
+        "DPI": 0.08502857142857129,
+        "DCA": 0.04096308186195823,
+        "TQA": 0.6025373996789739,
+        "DR": 0.3672552166934189,
+        "CH": 0.1775447833065811
+      }
+    },
+    {
+      "codigo_ibge": "4312385",
+      "municipio": "Monte Belo do Sul",
+      "uf": "RS",
+      "indices": {
+        "IVCAD": null,
+        "NC": null,
+        "DPI": null,
+        "DCA": null,
+        "TQA": null,
+        "DR": null,
+        "CH": null
+      }
+    },
+    {
+      "codigo_ibge": "4313086",
+      "municipio": "Nova Pádua",
+      "uf": "RS",
+      "indices": {
+        "IVCAD": null,
+        "NC": null,
+        "DPI": null,
+        "DCA": null,
+        "TQA": null,
+        "DR": null,
+        "CH": null
+      }
+    },
+    {
+      "codigo_ibge": "4213005",
+      "municipio": "Pinheiro Preto",
+      "uf": "SC",
+      "indices": {
+        "IVCAD": 0.2466831683168317,
+        "NC": 0.4639009900990099,
+        "DPI": 0.1187920792079208,
+        "DCA": 0.07920792079207921,
+        "TQA": 0.5614950495049504,
+        "DR": 0.1311881188118812,
+        "CH": 0.1258217821782178
+      }
+    },
+    {
+      "codigo_ibge": "4300802",
+      "municipio": "Antônio Prado",
+      "uf": "RS",
+      "indices": {
+        "IVCAD": 0.2701011904761905,
+        "NC": 0.4399970238095238,
+        "DPI": 0.1229613095238096,
+        "DCA": 0.1,
+        "TQA": 0.6201874999999998,
+        "DR": 0.2321428571428572,
+        "CH": 0.1052053571428571
+      }
+    },
+    {
+      "codigo_ibge": "4319000",
+      "municipio": "São Marcos",
+      "uf": "RS",
+      "indices": {
+        "IVCAD": 0.2991145833333335,
+        "NC": 0.4344732142857141,
+        "DPI": 0.09222619047619049,
+        "DCA": 0.0705357142857143,
+        "TQA": 0.646318452380952,
+        "DR": 0.4129464285714285,
+        "CH": 0.1381949404761906
+      }
+    },
+    {
+      "codigo_ibge": "4313359",
+      "municipio": "Nova Roma do Sul",
+      "uf": "RS",
+      "indices": {
+        "IVCAD": null,
+        "NC": null,
+        "DPI": null,
+        "DCA": null,
+        "TQA": null,
+        "DR": null,
+        "CH": null
+      }
+    },
+    {
+      "codigo_ibge": "3525904",
+      "municipio": "Jundiaí",
+      "uf": "SP",
+      "indices": {
+        "IVCAD": 0.2825329311627139,
+        "NC": 0.45981530452029,
+        "DPI": 0.07636451532931143,
+        "DCA": 0.04469052144450884,
+        "TQA": 0.6014886373026994,
+        "DR": 0.4138087761342037,
+        "CH": 0.09888678621601502
+      }
+    },
+    {
+      "codigo_ibge": "3204609",
+      "municipio": "Santa Teresa",
+      "uf": "ES",
+      "indices": {
+        "IVCAD": 0.2798326149425289,
+        "NC": 0.4096695402298851,
+        "DPI": 0.09933692528735626,
+        "DCA": 0.07140804597701149,
+        "TQA": 0.6250632183908039,
+        "DR": 0.2760416666666667,
+        "CH": 0.1975057471264369
+      }
+    },
+    {
+      "codigo_ibge": "3550605",
+      "municipio": "São Roque",
+      "uf": "SP",
+      "indices": {
+        "IVCAD": 0.2735447446179825,
+        "NC": 0.4479183199662302,
+        "DPI": 0.07263634444913453,
+        "DCA": 0.04343604896580831,
+        "TQA": 0.5969681300126666,
+        "DR": 0.3250844238075137,
+        "CH": 0.1551954411143941
+      }
+    }
+  ],
+  "estados": {
+    "RS": {
+      "completo": {
+        "indices": {
+          "IVCAD": 0.28229098988619516,
+          "NC": 0.37787794090425353,
+          "DPI": 0.08162462886203829,
+          "DCA": 0.05287945264166517,
+          "TQA": 0.6455966874927089,
+          "DR": 0.3532305285464721,
+          "CH": 0.18250580671850855
+        },
+        "cobertura": {
+          "IVCAD": {
+            "validos": 414,
+            "total": 497
+          },
+          "NC": {
+            "validos": 414,
+            "total": 497
+          },
+          "DPI": {
+            "validos": 414,
+            "total": 497
+          },
+          "DCA": {
+            "validos": 414,
+            "total": 497
+          },
+          "TQA": {
+            "validos": 414,
+            "total": 497
+          },
+          "DR": {
+            "validos": 414,
+            "total": 497
+          },
+          "CH": {
+            "validos": 414,
+            "total": 497
+          }
+        }
+      },
+      "sem_capital": {
+        "indices": {
+          "IVCAD": 0.28227672773890317,
+          "NC": 0.37787672577869386,
+          "DPI": 0.0816514960422315,
+          "DCA": 0.05288813285361751,
+          "TQA": 0.6456246993450662,
+          "DR": 0.35301282551683216,
+          "CH": 0.18257584020111828
+        },
+        "cobertura": {
+          "IVCAD": {
+            "validos": 413,
+            "total": 496
+          },
+          "NC": {
+            "validos": 413,
+            "total": 496
+          },
+          "DPI": {
+            "validos": 413,
+            "total": 496
+          },
+          "DCA": {
+            "validos": 413,
+            "total": 496
+          },
+          "TQA": {
+            "validos": 413,
+            "total": 496
+          },
+          "DR": {
+            "validos": 413,
+            "total": 496
+          },
+          "CH": {
+            "validos": 413,
+            "total": 496
+          }
+        }
+      }
+    },
+    "SC": {
+      "completo": {
+        "indices": {
+          "IVCAD": 0.28459060452670765,
+          "NC": 0.43453226363679026,
+          "DPI": 0.09700942024913543,
+          "DCA": 0.060545662403416835,
+          "TQA": 0.626103659702211,
+          "DR": 0.30014618948107197,
+          "CH": 0.18918605991866264
+        },
+        "cobertura": {
+          "IVCAD": {
+            "validos": 260,
+            "total": 295
+          },
+          "NC": {
+            "validos": 260,
+            "total": 295
+          },
+          "DPI": {
+            "validos": 260,
+            "total": 295
+          },
+          "DCA": {
+            "validos": 260,
+            "total": 295
+          },
+          "TQA": {
+            "validos": 260,
+            "total": 295
+          },
+          "DR": {
+            "validos": 260,
+            "total": 295
+          },
+          "CH": {
+            "validos": 260,
+            "total": 295
+          }
+        }
+      },
+      "sem_capital": {
+        "indices": {
+          "IVCAD": 0.28465385106709307,
+          "NC": 0.4347469930590118,
+          "DPI": 0.09716121785250179,
+          "DCA": 0.060604920311955614,
+          "TQA": 0.6263257290296375,
+          "DR": 0.29998882301738145,
+          "CH": 0.18907523663186077
+        },
+        "cobertura": {
+          "IVCAD": {
+            "validos": 259,
+            "total": 294
+          },
+          "NC": {
+            "validos": 259,
+            "total": 294
+          },
+          "DPI": {
+            "validos": 259,
+            "total": 294
+          },
+          "DCA": {
+            "validos": 259,
+            "total": 294
+          },
+          "TQA": {
+            "validos": 259,
+            "total": 294
+          },
+          "DR": {
+            "validos": 259,
+            "total": 294
+          },
+          "CH": {
+            "validos": 259,
+            "total": 294
+          }
+        }
+      }
+    },
+    "SP": {
+      "completo": {
+        "indices": {
+          "IVCAD": 0.26658755917614047,
+          "NC": 0.395264974218858,
+          "DPI": 0.07056114808791748,
+          "DCA": 0.049731405243014705,
+          "TQA": 0.6149853646549952,
+          "DR": 0.35796453873744916,
+          "CH": 0.11097457435977602
+        },
+        "cobertura": {
+          "IVCAD": {
+            "validos": 641,
+            "total": 645
+          },
+          "NC": {
+            "validos": 641,
+            "total": 645
+          },
+          "DPI": {
+            "validos": 641,
+            "total": 645
+          },
+          "DCA": {
+            "validos": 641,
+            "total": 645
+          },
+          "TQA": {
+            "validos": 641,
+            "total": 645
+          },
+          "DR": {
+            "validos": 641,
+            "total": 645
+          },
+          "CH": {
+            "validos": 641,
+            "total": 645
+          }
+        }
+      },
+      "sem_capital": {
+        "indices": {
+          "IVCAD": 0.26658969727890075,
+          "NC": 0.39527730903765346,
+          "DPI": 0.07060901152747892,
+          "DCA": 0.049742717185899024,
+          "TQA": 0.6150538770138548,
+          "DR": 0.3579272709879953,
+          "CH": 0.11088469472933513
+        },
+        "cobertura": {
+          "IVCAD": {
+            "validos": 640,
+            "total": 644
+          },
+          "NC": {
+            "validos": 640,
+            "total": 644
+          },
+          "DPI": {
+            "validos": 640,
+            "total": 644
+          },
+          "DCA": {
+            "validos": 640,
+            "total": 644
+          },
+          "TQA": {
+            "validos": 640,
+            "total": 644
+          },
+          "DR": {
+            "validos": 640,
+            "total": 644
+          },
+          "CH": {
+            "validos": 640,
+            "total": 644
+          }
+        }
+      }
+    },
+    "ES": {
+      "completo": {
+        "indices": {
+          "IVCAD": 0.2703554514878604,
+          "NC": 0.38093638691203224,
+          "DPI": 0.08443982895850884,
+          "DCA": 0.0448847205047461,
+          "TQA": 0.6422905337453596,
+          "DR": 0.32404729024035805,
+          "CH": 0.14550621752078655
+        },
+        "cobertura": {
+          "IVCAD": {
+            "validos": 78,
+            "total": 78
+          },
+          "NC": {
+            "validos": 78,
+            "total": 78
+          },
+          "DPI": {
+            "validos": 78,
+            "total": 78
+          },
+          "DCA": {
+            "validos": 78,
+            "total": 78
+          },
+          "TQA": {
+            "validos": 78,
+            "total": 78
+          },
+          "DR": {
+            "validos": 78,
+            "total": 78
+          },
+          "CH": {
+            "validos": 78,
+            "total": 78
+          }
+        }
+      },
+      "sem_capital": {
+        "indices": {
+          "IVCAD": 0.2703881932421483,
+          "NC": 0.3807815361542222,
+          "DPI": 0.08481622056221833,
+          "DCA": 0.044912792829778454,
+          "TQA": 0.6427547012921788,
+          "DR": 0.3232334306910717,
+          "CH": 0.14580309018934762
+        },
+        "cobertura": {
+          "IVCAD": {
+            "validos": 77,
+            "total": 77
+          },
+          "NC": {
+            "validos": 77,
+            "total": 77
+          },
+          "DPI": {
+            "validos": 77,
+            "total": 77
+          },
+          "DCA": {
+            "validos": 77,
+            "total": 77
+          },
+          "TQA": {
+            "validos": 77,
+            "total": 77
+          },
+          "DR": {
+            "validos": 77,
+            "total": 77
+          },
+          "CH": {
+            "validos": 77,
+            "total": 77
+          }
+        }
+      }
+    }
+  },
+  "metodo_referencia_estadual": "Média aritmética simples dos índices municipais válidos, com igual peso por município; não é o IVCAD oficial estadual."
+}
